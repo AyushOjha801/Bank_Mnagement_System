@@ -93,7 +93,7 @@ public class Fast_cash extends JFrame implements ActionListener {
             new Main_class(pin);
         }else {
             String amount = ((JButton)e.getSource()).getText().substring(2);
-            con c = new con();
+            connect c = new connect();
             Date date = new Date();
             try {
                 ResultSet resultSet = c.statement.executeQuery("select * from bank where pin = '" + pin + "'");

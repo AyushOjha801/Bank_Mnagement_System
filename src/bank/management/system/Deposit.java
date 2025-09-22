@@ -65,7 +65,7 @@ public class Deposit extends JFrame implements ActionListener {
                 if (textdeposit.getText().equals("")){
                     JOptionPane.showMessageDialog(null,"Please enter your Deposit Amount");
                 }else {
-                    con c = new con(); //for establishing the connection as connection class named as con.
+                    connect c = new connect(); //for establishing the connection as connection class named as con.
                     c.statement.executeUpdate("insert into bank values ("+pin+", '"+date+"', 'Deposit', '"+amount+"')"); //here we inserting vals to the database,
                     // and should be in same sequence as in database table
                     JOptionPane.showMessageDialog(null,"₹ " +amount+ " Deposited Sucessfully");

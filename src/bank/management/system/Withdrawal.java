@@ -74,7 +74,7 @@ public class Withdrawal extends JFrame implements ActionListener {
                     JOptionPane.showMessageDialog(null,"Please enter the amount you want to Withdraw");
 
                 } else {
-                    con c = new con();
+                    connect c = new connect();
                     ResultSet result = c.statement.executeQuery("select * from bank where pin = '"+pin+"'");
                     int balance = 0;
                     while (result.next()) {

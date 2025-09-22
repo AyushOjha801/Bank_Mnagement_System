@@ -97,7 +97,7 @@ public class Pin extends JFrame implements ActionListener {
                     return;
                 }
 
-                con c = new con();
+                connect c = new connect();
                 String q1 = "update bank set pin = '" + pin1 + "' where pin = '" + pin + "'";  // After establishing connection from con updating the pin values in all the tables in database.
                 String q2 = "update login set pin = '" + pin1 + "' where pin = '" + pin + "'";
                 String q3 = "update signupthree set pin = '" + pin1 + "' where pin = '" + pin + "'";

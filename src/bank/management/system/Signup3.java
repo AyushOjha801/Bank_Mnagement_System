@@ -224,7 +224,7 @@ public class Signup3 extends JFrame implements ActionListener {
                 if (acctype.equals("")){
                     JOptionPane.showMessageDialog(null, "Please fill all the fields !");
                 }else {
-                    con c1 = new con();
+                    connect c1 = new connect();
                     String q1 = "insert into signupthree values ( '"+formNo+"', '"+acctype+"', '"+cardno+"', '"+pin+"', '"+serv+"' )";  // this values for signupthree table in database
                     String q2 = "insert into login values ( '"+formNo+"', '"+cardno+"', '"+pin+"')";  //this for login table
                     c1.statement.executeUpdate(q1);

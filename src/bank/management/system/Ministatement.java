@@ -37,7 +37,7 @@ public class Ministatement extends JFrame implements ActionListener {
         add(l4);
 
         try {
-            con c = new con();
+            connect c = new connect();
             ResultSet resultset = c.statement.executeQuery("select * from login where pin = '"+pin+"'");
             while (resultset.next()){
                 l3.setText("Card Number :" +resultset.getString("card_no").substring(0,4) + "XXXXXXXX" + resultset.getString("card_no").substring(12));
@@ -50,7 +50,7 @@ public class Ministatement extends JFrame implements ActionListener {
 
         try {
             int balance = 0;
-            con c = new con();
+            connect c = new connect();
             ResultSet resultSet = c.statement.executeQuery("select * from bank where pin = '" + pin + "'");
             while (resultSet.next()) {
 

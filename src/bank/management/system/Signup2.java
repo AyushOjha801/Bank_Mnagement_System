@@ -212,7 +212,7 @@ public class Signup2 extends JFrame implements ActionListener {
             if (textpan.getText().equals("") || textadhaar.getText().equals("")){
                 JOptionPane.showMessageDialog(null, "Please fill all the fields !");
             }else {
-                con c1=new con();
+                connect c1=new connect();
                 String q = "insert into signuptwo values ('"+formNo+"', '"+rel+"', '"+cate+"', '"+inco+"', '"+edu+"', '"+occu+"', '"+pan+"', '"+aadhar+"', '"+snr_cit+"', '"+exist_acc+"' )";
                 c1.statement.executeUpdate(q);
                 new Signup3(formNo); // to send the formno to signup 3 page..

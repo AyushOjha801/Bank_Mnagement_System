@@ -117,7 +117,7 @@ public class Login extends JFrame implements ActionListener {
     public void actionPerformed(ActionEvent e) {
         try {
             if (e.getSource() == button1){
-                con c = new con();
+                connect c = new connect();
                 String cardno = textfield2.getText(); //here whatever user will give card no in textfield ,
                 String pin = passwordfield3.getText(); // we will store it in a string to chcek with the database entry.
                 String q = "select * from login where card_no = '"+cardno+"' and pin = '"+pin+"'";

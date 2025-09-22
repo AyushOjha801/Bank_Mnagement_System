@@ -224,7 +224,7 @@ public class Signup extends JFrame implements ActionListener {
             if (textname.getText().equals("")) {
                 JOptionPane.showMessageDialog(null, "Please fill all the fields !");
             }else {
-                con con1 = new con();
+                connect con1 = new connect();
                 String q = "insert into signup values('"+formNo+"', '"+name+"', '"+fathername+"', '"+dob+"', '"+gender+"', '"+email+"', '"+marital+"', '"+address+"', '"+city+"', '"+state+"', '"+pincode+"' )";
                 con1.statement.executeUpdate(q);
                 new Signup2(formNo);

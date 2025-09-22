@@ -42,7 +42,7 @@ public class Balance_enq extends JFrame implements ActionListener {
         int balance = 0;
 
         try {
-            con c = new con();
+            connect c = new connect();
             ResultSet resultSet = c.statement.executeQuery("select * from bank where pin = '"+pin+"'");
             while (resultSet.next()) {
 
